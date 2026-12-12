@@ -1,0 +1,73 @@
+dataset,centre,scene_id,original_filename,boundary_family,contact_sheet,position,decision,reason
+PolypGen,C1,C1_372OLCV1_100H0016_e07212669aa3_native,C1_372OLCV1_100H0016.jpg,frame_edge,1,1,include,
+PolypGen,C1,C1_106OLCV1_100H0012_0d069a0b1b2d_native,C1_106OLCV1_100H0012.jpg,frame_edge,1,2,include,
+PolypGen,C1,C1_608OLCV1_100H0012_480ad87f8ae5_native,C1_608OLCV1_100H0012.jpg,frame_edge,1,3,include,
+PolypGen,C1,C1_459OLCV1_100H0014_29a53a0a338a_native,C1_459OLCV1_100H0014.jpg,frame_edge,1,4,include,
+PolypGen,C1,C1_205OLCV1_100H0004_61197adcbf69_native,C1_205OLCV1_100H0004.jpg,frame_edge,1,5,include,
+PolypGen,C1,C1_510OLCV1_100H0008_822863f030b5_native,C1_510OLCV1_100H0008.jpg,frame_edge,1,6,include,
+PolypGen,C1,C1_419OLCV1_100H0014_c52b35e58f83_native,C1_419OLCV1_100H0014.jpg,frame_edge,1,7,include,
+PolypGen,C1,C1_887OLCV1_100H0002_b07beb0cbe3b_native,C1_887OLCV1_100H0002.jpg,frame_edge,1,8,exclude,Narrow annotated strip with ambiguous lesion contact
+PolypGen,C1,C1_295OLCV1_100H0006_25828e6c26ff_native,C1_295OLCV1_100H0006.jpg,frame_edge,1,9,include,
+PolypGen,C1,C1_656OLCV1_100H0012_c89da0089844_native,C1_656OLCV1_100H0012.jpg,frame_edge,1,10,include,
+PolypGen,C1,C1_413OLCV1_100S0019_8569f479a4e8_native,C1_413OLCV1_100S0019.jpg,frame_edge,1,11,exclude,Prominent instrument obscures the region next to the boundary
+PolypGen,C1,C1_175OLCV1_100H0099_0d154be29c57_native,C1_175OLCV1_100H0099.jpg,frame_edge,1,12,include,
+PolypGen,C2,C2_EndoCV2021_001397_c88704af508d_native,C2_EndoCV2021_001397.jpg,frame_edge,2,1,include,
+PolypGen,C2,C2_EndoCV2021_001420_f8262b524fea_native,C2_EndoCV2021_001420.jpg,optical_aperture_candidate,2,2,exclude,Dark lumen follows the outline of a largely visible lesion
+PolypGen,C2,C2_EndoCV2021_001124_c94001f41aef_native,C2_EndoCV2021_001124.jpg,frame_edge,2,3,include,
+PolypGen,C2,C2_EndoCV2021_001314_00f92f3f7d64_native,C2_EndoCV2021_001314.jpg,optical_aperture_candidate,2,4,exclude,Irregular dark region with uncertain optical boundary
+PolypGen,C2,C2_EndoCV2021_001118_f3c75c7ed825_native,C2_EndoCV2021_001118.jpg,frame_edge,2,5,include,
+PolypGen,C2,C2_EndoCV2021_001071_750cd21aa1bb_native,C2_EndoCV2021_001071.jpg,frame_edge,2,6,include,
+PolypGen,C2,C2_EndoCV2021_001030_69297e348d5e_native,C2_EndoCV2021_001030.jpg,optical_aperture_candidate,2,7,exclude,Fragmented dark tissue region and uncertain optical boundary
+PolypGen,C2,C2_EndoCV2021_001286_ace9739bdabd_native,C2_EndoCV2021_001286.jpg,optical_aperture_candidate,2,8,exclude,Visible instrument and fragmented dark tissue region
+PolypGen,C2,C2_EndoCV2021_001031_c638b6b29b59_native,C2_EndoCV2021_001031.jpg,optical_aperture_candidate,2,9,exclude,Fragmented dark tissue region and uncertain optical boundary
+PolypGen,C2,C2_EndoCV2021_001013_41ec01a88d3d_native,C2_EndoCV2021_001013.jpg,frame_edge,2,10,include,
+PolypGen,C2,C2_EndoCV2021_001347_e42ae0de3988_native,C2_EndoCV2021_001347.jpg,optical_aperture_candidate,2,11,exclude,Dark and blurred tissue next to visible lesion
+PolypGen,C2,C2_EndoCV2021_001393_9ca62c0fca3a_native,C2_EndoCV2021_001393.jpg,optical_aperture_candidate,2,12,exclude,Fragmented dark tissue and bright occluding structure
+PolypGen,C3,C3_C3_EndoCV2021_0020_47ff6dfeb185_native,C3_C3_EndoCV2021_0020.jpg,optical_aperture_candidate,3,1,include,
+PolypGen,C3,C3_C3_EndoCV2021_00392_b7b2a20f62b8_native,C3_C3_EndoCV2021_00392.jpg,optical_aperture_candidate,3,2,exclude,Visible text overlay at the optical boundary
+PolypGen,C3,C3_C3_EndoCV2021_0031_32f814c492d7_native,C3_C3_EndoCV2021_0031.jpg,frame_edge,3,3,include,
+PolypGen,C3,C3_C3_EndoCV2021_00406_24c2678953cf_native,C3_C3_EndoCV2021_00406.jpg,frame_edge,3,4,include,
+PolypGen,C3,C3_C3_EndoCV2021_00232_239fdd9e2cf6_native,C3_C3_EndoCV2021_00232.jpg,frame_edge,3,5,exclude,Visible text overlay adjacent to the lesion
+PolypGen,C3,C3_C3_EndoCV2021_00131_a02a549a023e_native,C3_C3_EndoCV2021_00131.jpg,optical_aperture_candidate,3,6,include,
+PolypGen,C3,C3_C3_EndoCV2021_00426_20d535cf0e66_native,C3_C3_EndoCV2021_00426.jpg,optical_aperture_candidate,3,7,exclude,Lesion outline largely visible with ambiguous cut at right
+PolypGen,C3,C3_C3_EndoCV2021_00376_841f521c9a47_native,C3_C3_EndoCV2021_00376.jpg,frame_edge,3,8,include,
+PolypGen,C3,C3_C3_EndoCV2021_0067_b528338f66b1_native,C3_C3_EndoCV2021_0067.jpg,optical_aperture_candidate,3,9,include,
+PolypGen,C3,C3_C3_EndoCV2021_00189_7094565055e9_native,C3_C3_EndoCV2021_00189.jpg,frame_edge,3,10,include,
+PolypGen,C3,C3_C3_EndoCV2021_00427_0f3fec45a3de_native,C3_C3_EndoCV2021_00427.jpg,optical_aperture_candidate,3,11,exclude,Visible text overlay near the optical boundary
+PolypGen,C3,C3_C3_EndoCV2021_00419_65bae8ff2d81_native,C3_C3_EndoCV2021_00419.jpg,optical_aperture_candidate,3,12,include,
+PolypGen,C4,C4_14_endocv2021_positive_949_7405132406f2_native,C4_14_endocv2021_positive_949.jpg,frame_edge,4,1,include,
+PolypGen,C4,C4_28_endocv2021_positive_1311_d0714714b0d4_native,C4_28_endocv2021_positive_1311.jpg,frame_edge,4,2,include,
+PolypGen,C4,C4_32_endocv2021_positive_269_99503ad2af42_native,C4_32_endocv2021_positive_269.jpg,frame_edge,4,3,include,
+PolypGen,C4,C4_9_endocv2021_positive_324_b59b5914f6a9_native,C4_9_endocv2021_positive_324.jpg,frame_edge,4,4,include,
+PolypGen,C4,C4_9_endocv2021_positive_1006_60bdc2bc8bc7_native,C4_9_endocv2021_positive_1006.jpg,optical_aperture_candidate,4,5,include,
+PolypGen,C4,C4_22_endocv2021_positive_1095_e1ad67deb82d_native,C4_22_endocv2021_positive_1095.jpg,frame_edge,4,6,include,
+PolypGen,C4,C4_31_endocv2021_positive_251_c2e5bc13b8db_native,C4_31_endocv2021_positive_251.jpg,frame_edge,4,7,include,
+PolypGen,C4,C4_9_endocv2021_positive_538_86aa230649cc_native,C4_9_endocv2021_positive_538.jpg,frame_edge,4,8,include,
+PolypGen,C4,C4_20_endocv2021_positive_69_ca03fcf8e98e_native,C4_20_endocv2021_positive_69.jpg,frame_edge,4,9,include,
+PolypGen,C4,C4_9_endocv2021_positive_457_5a2c14c7fe4f_native,C4_9_endocv2021_positive_457.jpg,frame_edge,4,10,include,
+PolypGen,C4,C4_23_endocv2021_positive_269_6d262e679cc5_native,C4_23_endocv2021_positive_269.jpg,frame_edge,4,11,include,
+PolypGen,C4,C4_26_endocv2021_positive_1156_ba4edfba305c_native,C4_26_endocv2021_positive_1156.jpg,frame_edge,4,12,include,
+PolypGen,C5,C5_EndoCV2021_C5_50000199_158a35096cbe_native,C5_EndoCV2021_C5_50000199.jpg,frame_edge,5,1,include,
+PolypGen,C5,C5_EndoCV2021_C5_50000322_f0b8553237ac_native,C5_EndoCV2021_C5_50000322.jpg,frame_edge,5,2,include,
+PolypGen,C5,C5_EndoCV2021_C5_50000240_42bc5f61eb74_native,C5_EndoCV2021_C5_50000240.jpg,frame_edge,5,3,include,
+PolypGen,C5,C5_EndoCV2021_C5_50000256_e259be3ac887_native,C5_EndoCV2021_C5_50000256.jpg,frame_edge,5,4,include,
+PolypGen,C5,C5_EndoCV2021_C5_50000125_21cecfbad879_native,C5_EndoCV2021_C5_50000125.jpg,frame_edge,5,5,exclude,Scope overlay and ambiguous extent at the lower edge
+PolypGen,C5,C5_EndoCV2021_C5_50000284_af038fbd834e_native,C5_EndoCV2021_C5_50000284.jpg,frame_edge,5,6,include,
+PolypGen,C5,C5_EndoCV2021_C5_50000071_f70d45761484_native,C5_EndoCV2021_C5_50000071.jpg,frame_edge,5,7,include,
+PolypGen,C5,C5_EndoCV2021_C5_50000151_d22a5543a938_native,C5_EndoCV2021_C5_50000151.jpg,frame_edge,5,8,include,
+PolypGen,C5,C5_EndoCV2021_C5_50000149_4fded7c5f628_native,C5_EndoCV2021_C5_50000149.jpg,frame_edge,5,9,include,
+PolypGen,C5,C5_EndoCV2021_C5_50000281_4ec442835064_native,C5_EndoCV2021_C5_50000281.jpg,frame_edge,5,10,include,
+PolypGen,C5,C5_EndoCV2021_C5_50000319_f1f18fae8694_native,C5_EndoCV2021_C5_50000319.jpg,frame_edge,5,11,include,
+PolypGen,C5,C5_EndoCV2021_C5_50000036_53ccc098caab_native,C5_EndoCV2021_C5_50000036.jpg,frame_edge,5,12,exclude,Bright occluder at lesion and image boundary contact
+PolypGen,C6,C6_EndoCV2021_C6_0100008_c7dbd353e91f_native,C6_EndoCV2021_C6_0100008.jpg,optical_aperture_candidate,6,1,exclude,Rectangular overlay merged with the proposed optical boundary
+PolypGen,C6,C6_EndoCV2021_C6_0100112_e67c9ee95ab9_native,C6_EndoCV2021_C6_0100112.jpg,optical_aperture_candidate,6,2,include,
+PolypGen,C6,C6_EndoCV2021_C6_0100022_143e5719b685_native,C6_EndoCV2021_C6_0100022.jpg,frame_edge,6,3,exclude,Prominent acquisition text next to the boundary
+PolypGen,C6,C6_EndoCV2021_C6_0100061_47069aa6f7e2_native,C6_EndoCV2021_C6_0100061.jpg,frame_edge,6,4,include,
+PolypGen,C6,C6_EndoCV2021_C6_0100007_caab2e21cdbc_native,C6_EndoCV2021_C6_0100007.jpg,frame_edge,6,5,include,
+PolypGen,C6,C6_EndoCV2021_C6_0100034_b60e074ff055_native,C6_EndoCV2021_C6_0100034.jpg,optical_aperture_candidate,6,6,exclude,Rectangular overlay merged with the proposed optical boundary
+PolypGen,C6,C6_EndoCV2021_C6_0100018_dabe40a8012e_native,C6_EndoCV2021_C6_0100018.jpg,frame_edge,6,7,include,
+PolypGen,C6,C6_EndoCV2021_C6_0100006_c2894ad03727_native,C6_EndoCV2021_C6_0100006.jpg,frame_edge,6,8,exclude,Prominent acquisition text next to the boundary
+PolypGen,C6,C6_EndoCV2021_C6_0100107_50e971954daf_native,C6_EndoCV2021_C6_0100107.jpg,frame_edge,6,9,exclude,Probable near duplicate of another accepted input view
+PolypGen,C6,C6_EndoCV2021_C6_0100044_73e2be137a48_native,C6_EndoCV2021_C6_0100044.jpg,optical_aperture_candidate,6,10,exclude,Fragmented dark tissue region and largely visible lesion outline
+PolypGen,C6,C6_EndoCV2021_C6_0100060_4c0c8f0b9dde_native,C6_EndoCV2021_C6_0100060.jpg,frame_edge,6,11,include,
+PolypGen,C6,C6_EndoCV2021_C6_0100109_11e9903442d6_native,C6_EndoCV2021_C6_0100109.jpg,optical_aperture_candidate,6,12,include,

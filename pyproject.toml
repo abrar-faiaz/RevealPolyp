@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "revealpolyp"
+version = "0.1.0"
+description = "Amodal lesion completion beyond the endoscopic field of view"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26,<3",
+    "opencv-python-headless>=4.9,<5",
+    "scipy>=1.12,<2",
+    "Pillow>=10,<13",
+    "torch>=2.4,<3",
+]
+
+[project.optional-dependencies]
+geometry = ["timm==0.9.16"]
+appearance = [
+    "accelerate>=0.33,<2",
+    "diffusers>=0.31,<0.40",
+    "transformers>=4.44,<5",
+    "huggingface-hub>=0.26,<1",
+    "safetensors>=0.4,<1",
+]
+evaluation = ["pandas>=2.2,<4", "scikit-image>=0.24,<1", "lpips==0.1.4"]
+
+[project.scripts]
+revealpolyp = "revealpolyp.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["revealpolyp"]

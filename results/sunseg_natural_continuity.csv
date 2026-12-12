@@ -1,0 +1,3 @@
+split,cases,frames,raw_case_macro_seam,refined_case_macro_seam,relative_reduction_pct,paired_reduction_ci_low,paired_reduction_ci_high,frames_improved,frames_worse,refined_deep_drift,changed_outside_revised_target,reclassified_rim_pixels,frames_with_reclassified_rim
+test,12,19,0.13924254476020506,0.02210747486147294,84.12304594149363,0.07361241902394655,0.1622202935793484,19,0,3.409113151751098e-05,0,4466,13
+val,8,14,0.12560218759052388,0.026132686225453082,79.1940835372642,0.06226358551546922,0.13485668339092377,14,0,1.81709378029799e-05,0,4835,12

@@ -1,0 +1,49 @@
+dataset,centre,scene_id,original_filename,boundary_family,contact_sheet,position,decision,reason
+Kvasir-SEG,,cju13hp5rnbjx0835bf0jowgx_76d22ff95fb1_native,cju13hp5rnbjx0835bf0jowgx.jpg,optical_aperture_candidate,1,1,exclude,Acquisition overlay on the lesion and ambiguous truncation
+Kvasir-SEG,,cju7avvi51iox0817ym55y6tt_ef15ccb9523d_native,cju7avvi51iox0817ym55y6tt.jpg,optical_aperture_candidate,1,2,exclude,Acquisition overlay merged with the estimated aperture
+Kvasir-SEG,,cju8dm2cau2km0818jsv9eeq2_714f3d2fa1a4_native,cju8dm2cau2km0818jsv9eeq2.jpg,frame_edge,1,3,exclude,Rectangular overlay intersects the annotated lesion
+Kvasir-SEG,,cju892fesoq2g0801n0e0jyia_76a68cc32e12_native,cju892fesoq2g0801n0e0jyia.jpg,optical_aperture_candidate,1,4,exclude,Rectangular overlay merged with the proposed exterior
+Kvasir-SEG,,cju43in5fm22c08175rxziqrk_eb761d8be99f_native,cju43in5fm22c08175rxziqrk.jpg,frame_edge,1,5,include,
+Kvasir-SEG,,cju2ysg748ru80878sp6j0gm0_684b133aa98f_native,cju2ysg748ru80878sp6j0gm0.jpg,frame_edge,1,6,exclude,Rectangular overlay and bright occluder near lesion contact
+Kvasir-SEG,,cju1fb9236a110801yvg0fwju_28fd860530e5_native,cju1fb9236a110801yvg0fwju.jpg,frame_edge,1,7,exclude,Acquisition overlay and rectangular blocked region at contact
+Kvasir-SEG,,cju8bbznkrf5g0871jncffynk_1a432e6d1b53_native,cju8bbznkrf5g0871jncffynk.jpg,optical_aperture_candidate,1,8,exclude,Annotated lesion outline already largely visible
+Kvasir-SEG,,cju87li0zn3yb0817kbwgjiz8_d32e598cbf07_native,cju87li0zn3yb0817kbwgjiz8.jpg,frame_edge,1,9,exclude,Rectangular overlay intersects the annotated lesion
+Kvasir-SEG,,cju2yo1j1v0qz09934o0e683p_0b67f36eeb65_native,cju2yo1j1v0qz09934o0e683p.jpg,frame_edge,1,10,include,
+Kvasir-SEG,,cju32l161bi1v07990vm376in_d0c1de753a26_native,cju32l161bi1v07990vm376in.jpg,frame_edge,1,11,include,
+Kvasir-SEG,,cju5nxkujgscq0817l9gss626_28e99d802495_native,cju5nxkujgscq0817l9gss626.jpg,frame_edge,1,12,exclude,Rectangular overlay adjacent to the proposed continuation
+Kvasir-SEG,,cju8a1jtvpt9m081712iwkca7_756b6d8c97eb_native,cju8a1jtvpt9m081712iwkca7.jpg,frame_edge,2,1,include,
+Kvasir-SEG,,cju3u815rg4ek0850vvhtcvcm_440e7b485828_native,cju3u815rg4ek0850vvhtcvcm.jpg,optical_aperture_candidate,2,2,exclude,Rectangular overlay and acquisition text at contact
+Kvasir-SEG,,cju7es23b2vcp0755gpbm9s7v_124138f3126c_native,cju7es23b2vcp0755gpbm9s7v.jpg,frame_edge,2,3,include,
+Kvasir-SEG,,cju6x97w4vwua0850x0997r0a_9ee521e7794e_native,cju6x97w4vwua0850x0997r0a.jpg,optical_aperture_candidate,2,4,exclude,Acquisition text and rectangular overlay merged with aperture
+Kvasir-SEG,,cju83u9ftk3ni0987qnhlcinv_94cebc4029b8_native,cju83u9ftk3ni0987qnhlcinv.jpg,frame_edge,2,5,exclude,Rectangular overlay intersects the annotated lesion
+Kvasir-SEG,,cju171py4qiha0835u8sl59ds_0e5f9c107573_native,cju171py4qiha0835u8sl59ds.jpg,frame_edge,2,6,include,
+Kvasir-SEG,,cju412uwlkva50850d1ps1ww7_b24d5b17dbd0_native,cju412uwlkva50850d1ps1ww7.jpg,optical_aperture_candidate,2,7,exclude,Rectangular overlay adjacent to the lesion boundary
+Kvasir-SEG,,cju17x0j4nfc10993y31pvlgs_4d7010b3fdfb_native,cju17x0j4nfc10993y31pvlgs.jpg,frame_edge,2,8,include,
+Kvasir-SEG,,cju6v4szov55u0871qmqz3v8n_4f30a18b754f_native,cju6v4szov55u0871qmqz3v8n.jpg,frame_edge,2,9,include,
+Kvasir-SEG,,cju2pag1f0s4r0878h52uq83s_d83d33480a7b_native,cju2pag1f0s4r0878h52uq83s.jpg,optical_aperture_candidate,2,10,exclude,Rectangular overlay and unclear truncation
+Kvasir-SEG,,cju30df2j09dd08351ayx2t6w_7bd3da942537_native,cju30df2j09dd08351ayx2t6w.jpg,optical_aperture_candidate,2,11,exclude,Acquisition overlay and lesion shape largely visible
+Kvasir-SEG,,cju3xeexgii1j0817zs68tb4g_02f8bbbe5655_native,cju3xeexgii1j0817zs68tb4g.jpg,optical_aperture_candidate,2,12,include,
+Kvasir-SEG,,cju17v6ih0u7808783zcbg1jy_27a1226086d4_native,cju17v6ih0u7808783zcbg1jy.jpg,frame_edge,3,1,exclude,Acquisition text and ambiguous visible lesion truncation
+Kvasir-SEG,,cju84aoa3ktwn0755pfl4gfwd_54acba479499_native,cju84aoa3ktwn0755pfl4gfwd.jpg,optical_aperture_candidate,3,2,exclude,Rectangular overlay intersects the annotated lesion
+Kvasir-SEG,,cju2t9tdwuk700835kv0ljmtl_f6b44814100d_native,cju2t9tdwuk700835kv0ljmtl.jpg,optical_aperture_candidate,3,3,exclude,Acquisition overlay merged with proposed optical target
+Kvasir-SEG,,cju1871y11d6r0799k6cw4yze_baea1ef0dcd5_native,cju1871y11d6r0799k6cw4yze.jpg,optical_aperture_candidate,3,4,include,
+Kvasir-SEG,,cju1hmff8tkp809931jps6fbr_d3fec6886a07_native,cju1hmff8tkp809931jps6fbr.jpg,frame_edge,3,5,exclude,Scope overlay at the lesion and uncertain boundary contact
+Kvasir-SEG,,cju6z9a9kwsl007552s49rx6i_e0b9c6a82e41_native,cju6z9a9kwsl007552s49rx6i.jpg,frame_edge,3,6,include,
+Kvasir-SEG,,cju8a84g0q76m0818hwiggkod_7aa4f10e90cd_native,cju8a84g0q76m0818hwiggkod.jpg,optical_aperture_candidate,3,7,exclude,Rectangular overlay and acquisition text at the aperture
+Kvasir-SEG,,cju17otoe119u0799nqcbl8n1_9c37a05d478c_native,cju17otoe119u0799nqcbl8n1.jpg,frame_edge,3,8,include,
+Kvasir-SEG,,cju15wdt3zla10801odjiw7sy_746a2fa96e4b_native,cju15wdt3zla10801odjiw7sy.jpg,frame_edge,3,9,include,
+Kvasir-SEG,,cju7dff9529h208503w60lbil_e445507ab38f_native,cju7dff9529h208503w60lbil.jpg,optical_aperture_candidate,3,10,exclude,Acquisition overlay adjacent to the lesion
+Kvasir-SEG,,cju7d5m0p23kn09871rk7pu3v_17a31f8cc93d_native,cju7d5m0p23kn09871rk7pu3v.jpg,frame_edge,3,11,include,
+Kvasir-SEG,,cju8bafgqrf4x0818twisk3ea_10bfb7d8f8cc_native,cju8bafgqrf4x0818twisk3ea.jpg,optical_aperture_candidate,3,12,exclude,Rectangular overlay merged with the proposed optical aperture
+Kvasir-SEG,,cju3xzvnzj0hd0755xprz39nj_609d005ed0ed_native,cju3xzvnzj0hd0755xprz39nj.jpg,frame_edge,4,1,include,
+Kvasir-SEG,,cju33eqwbcch208012jikwdky_49625338f6ff_native,cju33eqwbcch208012jikwdky.jpg,optical_aperture_candidate,4,2,exclude,Scope overlay produces stepped boundary near lesion
+Kvasir-SEG,,cju3yht87j83m08507yk1u1fg_3d228dd1f2f8_native,cju3yht87j83m08507yk1u1fg.jpg,frame_edge,4,3,exclude,Acquisition text and rectangular overlay intersect the target
+Kvasir-SEG,,cju3tp94kfstl08181awh6z49_d5b0ea282136_native,cju3tp94kfstl08181awh6z49.jpg,optical_aperture_candidate,4,4,exclude,Rectangular overlay merged with proposed optical aperture
+Kvasir-SEG,,cju2sszfq3uye0878sucelzk2_b64bd8c184df_native,cju2sszfq3uye0878sucelzk2.jpg,frame_edge,4,5,include,
+Kvasir-SEG,,cju8cattbsivm0818p446wgel_59c3c6e4bd54_native,cju8cattbsivm0818p446wgel.jpg,optical_aperture_candidate,4,6,exclude,Acquisition overlay and scope block near lesion contact
+Kvasir-SEG,,cju7ebe962hr409872ovibahw_da322e639625_native,cju7ebe962hr409872ovibahw.jpg,frame_edge,4,7,include,
+Kvasir-SEG,,cju7db7lp2f400755tntd1ohf_0fd27131ed94_native,cju7db7lp2f400755tntd1ohf.jpg,frame_edge,4,8,include,
+Kvasir-SEG,,cju7b5afm1nfw0801xqm8bf8q_a2064f953019_native,cju7b5afm1nfw0801xqm8bf8q.jpg,optical_aperture_candidate,4,9,exclude,Acquisition overlay at the narrow lesion and aperture contact
+Kvasir-SEG,,cju3y54kwj3nr0801biidlb4e_90bc314e5f57_native,cju3y54kwj3nr0801biidlb4e.jpg,frame_edge,4,10,include,
+Kvasir-SEG,,cju88y1mwoln50871emyfny1g_41933b3eb4dd_native,cju88y1mwoln50871emyfny1g.jpg,frame_edge,4,11,exclude,Rectangular overlay occludes the lesion boundary
+Kvasir-SEG,,cju5i39mreass0817au8p22zy_1af18ae1959e_native,cju5i39mreass0817au8p22zy.jpg,optical_aperture_candidate,4,12,exclude,Acquisition overlay merged with the proposed exterior
